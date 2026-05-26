@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/processo.js": {
+      "maxDuration": 10
+    }
+  }
+}
